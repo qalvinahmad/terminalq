@@ -6,6 +6,8 @@
 
 > Stage one, tested on Linux. Type-checked for Apple silicon but not yet run on a Mac.
 
+**[Live demo](https://terminalq.vercel.app)**
+
 ## Features
 
 - Every command is a block with its output, status and duration
